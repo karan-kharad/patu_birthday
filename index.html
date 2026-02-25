@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise for You 💖</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div id="floating-elements-container"></div>
+
+    <!-- Password Screen -->
+    <div id="password-screen" class="screen">
+        <div class="content-card">
+            <div class="main-gif-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJobmU0cHFqNmhodGZ6OHR4ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1z/5xaOcLGzM1Snd2zOEcU/giphy.gif"
+                    alt="Cute Teddy" id="main-gif">
+            </div>
+            <h1 class="cute-text">Patu It’s your special day 🥺🎂</h1>
+            <p class="cute-subtext">Enter the secret password to unlock your surprise 💌</p>
+
+            <div class="input-container">
+                <input type="password" id="password-input" placeholder="The secret word..." autocomplete="off">
+                <button id="unlock-btn">Unlock My Heart 💖</button>
+            </div>
+            <p id="error-msg" class="hidden">Try again, my love... 🥺</p>
+        </div>
+    </div>
+
+    <!-- Main Content Screen (Hidden Initially) -->
+    <div id="main-content" class="screen hidden">
+        <nav>
+            <button id="music-toggle" class="floating-btn">🎵</button>
+        </nav>
+
+        <section id="hero-section">
+            <h2 class="title-text">Happy Birthday, Cutie! ✨</h2>
+            <div class="photo-gallery" id="gallery">
+                <!-- Gallery items will be injected by JS -->
+            </div>
+        </section>
+
+        <section id="video-section">
+            <h3 class="section-title">Some Sweet Moments 🎥</h3>
+            <div class="video-container">
+                <video class="moment-video" controls loop muted playsinline>
+                    <source src="assets/60.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <section id="final-surprise" class="full-screen">
+            <div class="typing-container">
+                <p id="typing-text"></p>
+            </div>
+            <button id="last-surprise-btn" class="glowing-btn hidden">One More Cute Surprise 🥺</button>
+            <div id="hidden-message" class="hidden">
+                <div class="message-card">
+                    <h3>My Heart for You</h3>
+                    <p>You are the most amazing person I've ever met. Every day with you is a gift, but today is extra
+                        special because it's the day the world got a lot brighter. I love you more than words can say!
+                        💌</p>
+                    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJobmU0cHFqNmhodGZ6OHR4ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1z/v6aOjy0Qo1fIA/giphy.gif"
+                        alt="Hearts" class="sticker">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="unlock-sound">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2013/2013-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
